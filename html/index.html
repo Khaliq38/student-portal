@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Portal</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="css/style.css">
+
+
+
+<!-- neecha tamam ter code mix hai/tha  to soc nahi hai to hard he both code organization ke liya bhi -->
+</head>
+
+<body>
+     <!-- Header-section -->
+<h1>Student Portal</h1>
+   
+<!-- Main section or content area . -->
+<form>
+
+<input id="name" type="text"pattern="^[A-Za-z\s]+$" required placeholder="Enter your name."> 
+
+<span id="msg"></span>             <!--or yaha per h1 se leker div tak sementic tags istemal nahi hai to this is a readablity problem.-->
+
+<input id="age" type="number" placeholder="Enter your Age.">
+
+<!-- buttons of form for actions to be performed. -->
+<button type="button" id="addBtn">Add Student</button>
+<button type="button" id="clearBtn">Clear Form</button>
+
+</form>
+
+<br>
+ <!-- searching section of the form. -->
+<input id="search" placeholder="Search Student" onkeyup="searchStudent()">
+
+<p id="count" class="students">Students: </p>
+
+<table id="table">
+
+<tr>
+<th>Name</th>                 <!--yeh  code table wala phir naming convention ka issue ha. -->
+<th>Age</th>
+<th>Action</th>
+</tr>
+
+</table>
+
+<!-- theme swicth button -->
+ <button id="themeBtn">Toggle Theme</button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
